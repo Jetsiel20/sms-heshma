@@ -1,0 +1,30 @@
+# Credenciales — NUNCA al repo
+.env
+
+# Base de datos local
+*.db
+*.db-shm
+*.db-wal
+
+# Archivo de heartbeat del cron (se genera en runtime)
+.cron_heartbeat
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# PythonAnywhere Passenger restart
+tmp/restart.txt
+
+# OS
+.DS_Store
+Thumbs.db
